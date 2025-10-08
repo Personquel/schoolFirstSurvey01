@@ -23,3 +23,4 @@ A simple Node.js survey website that fetches 5 questions from a database and rec
 - **responses**: Stores user answers with timestamps
 
 The server automatically creates sample questions on first run."# schoolsurvey" .
+"# SchoolFirstSurvey" 
